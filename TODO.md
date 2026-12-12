@@ -10,7 +10,7 @@ The **design rationale** (why people as nodes, rolling windows, how you’ll eva
 
 ## Where you are today
 
-You can **unpack the public dataset** and **count mailboxes**. The code is **scaffolded** for later steps, but those steps are **not running yet**.
+You can **unpack the public dataset** and **count mailboxes** with stage 1 in [`run.py`](run.py). The **`src/enron_gnn/`** package already has preprocessing, graph, temporal, features, models, training, and evaluation modules. Stages 2 through 5 are **not wired into the runner yet**.
 
 You also have a **single runner** ([`run.py`](run.py)) with flags for **“reuse what’s already built”** vs **“throw away and rebuild”** per stage — so as you add stages, you keep that pattern.
 
